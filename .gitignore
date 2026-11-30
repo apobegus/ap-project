@@ -1,0 +1,4 @@
+# Project exclude paths
+/ear/target/
+/ejb/target/
+/web/target/

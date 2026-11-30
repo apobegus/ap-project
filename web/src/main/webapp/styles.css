@@ -1,0 +1,70 @@
+.table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+.table tr:nth-child(odd) {
+	background-color: #ffffff;
+}
+
+.table tr:nth-child(even) {
+	background-color: #f1f1f1;
+}
+
+.table th {
+	border: 1px solid #888;
+	padding: 10px;
+	text-align: center;
+	vertical-align: middle;
+	position: relative;
+	background: #92b9e4;
+	width: 150px;
+}
+
+.table th.th-action {
+	padding: 8px;
+	width: 100px;
+}
+
+.table td {
+	border: 1px solid #888;
+	padding: 4px;
+	vertical-align: middle;
+	position: relative;
+	width: 150px;
+}
+
+.table td.td-left {
+	text-align: left;
+}
+
+.table td.td-right {
+	text-align: right;
+}
+
+.form-control {
+	width: 100px;
+	vertical-align: middle;
+}
+
+.table td:hover {
+	background: #fbf0a8;
+}
+
+.table td:hover:before {
+	content: '';
+	position: absolute;
+	top: 0px;
+	right: 0px;
+	bottom: 0px;
+	left: 0px;
+	border: 1px solid rgb(255, 0, 30);
+}
+
+.a {
+	text-decoration: none;
+}
+
+.equipment {
+	white-space: nowrap;
+}
